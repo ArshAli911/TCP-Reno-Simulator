@@ -1,0 +1,19 @@
+Burst Loss Trace Summary
+========================
+Input trace: burst_loss.tr
+CSV table: burst_loss_table.csv
+Tabular trace: burst_loss_table.tr
+
+Total trace rows: 2244
+Event counts: {'enqueue': 743, 'dequeue': 743, 'receive': 743, 'drop': 15}
+Packet type counts: {'tcp': 1152, 'ack': 1092}
+Received TCP bytes at node 2: 188280
+Total packets dropped: 15
+Average TCP throughput at node 2: 495.265152 Kbps
+Packet loss table: burst_loss_packet_loss.txt
+Packet loss CSV: burst_loss_packet_loss.csv
+
+Throughput definition:
+Running throughput is calculated from received TCP packets at destination node 2:
+throughput_kbps = received_tcp_bytes_at_node_2 * 8 / elapsed_time / 1000
+where elapsed_time starts at the first received TCP packet at node 2.
