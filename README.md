@@ -1,4 +1,4 @@
-# TCP Reno Simulator
+# TCP-Reno-Congestion-Control-Simulation
 
 NS-2 simulation and trace-analysis utilities for studying TCP Reno behavior during burst packet-loss periods.
 
